@@ -45,7 +45,7 @@ These commands were used to identify the current user, hostname, Linux kernel/sy
 
 ### Evidence
 
-![System Information](screenshots/01-system-information.png)
+
 
 ---
 
