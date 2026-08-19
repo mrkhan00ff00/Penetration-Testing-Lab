@@ -45,6 +45,7 @@ These commands were used to identify the current user, hostname, Linux kernel/sy
 
 ### Evidence
 
+<img width="653" height="252" alt="01-system-information" src="https://github.com/user-attachments/assets/aa51c72c-d0c4-41fe-a296-2f99dc4d55b9" />
 
 
 ---
@@ -91,7 +92,8 @@ The `/24` prefix corresponds to the subnet mask:
 
 ### Evidence
 
-![IPv4 Address](screenshots/02-ip-address.png)
+<img width="656" height="282" alt="02-ip-address png" src="https://github.com/user-attachments/assets/ea689d36-4878-465a-b528-55810f90458c" />
+
 
 ---
 
@@ -125,7 +127,8 @@ eth0
 
 ### Evidence
 
-![Routing Table](screenshots/03-routing-table.png)
+<img width="670" height="118" alt="03-routing-table png" src="https://github.com/user-attachments/assets/ac4f20b9-ad11-46b0-922c-33b77f360b84" />
+
 
 ---
 
@@ -161,7 +164,8 @@ Another local neighbour:
 
 ### Evidence
 
-![ARP Neighbours](screenshots/04-arp-neighbors.png)
+<img width="496" height="98" alt="04-arp-neighbors" src="https://github.com/user-attachments/assets/c5b918f4-f72e-4e8f-ab8a-ed115cc9b461" />
+
 
 ---
 
@@ -187,7 +191,8 @@ The test used ICMP echo requests and replies to verify network connectivity.
 
 ### Evidence
 
-![Gateway Ping](screenshots/05-gateway-ping.png)
+<img width="506" height="211" alt="05-gateway-ping" src="https://github.com/user-attachments/assets/d40e27bc-02c3-49a8-93b2-e66eb9d51e16" />
+
 
 ---
 
